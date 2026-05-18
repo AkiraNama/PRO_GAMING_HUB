@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Gaming Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>PRO GAMING HUB</h1>
+    </header>
+
+    <div id="image">
+        Hover over or TAB focus an image below to display here.
+    </div>
+
+    <div class="gallery">
+        <img class="preview" 
+             src="https://picsum.photos/800/500?random=1" 
+             alt="Next-gen console controller with neon glowing lights setup" 
+             onmouseover="update(this)" 
+             onmouseleave="undo()"
+             onfocus="update(this)"
+             onblur="undo()">
+
+        <img class="preview" 
+             src="https://picsum.photos/800/500?random=2" 
+             alt="Immersive competitive esports tournament arena stage background" 
+             onmouseover="update(this)" 
+             onmouseleave="undo()"
+             onfocus="update(this)"
+             onblur="undo()">
+
+        <img class="preview" 
+             src="https://picsum.photos/800/500?random=3" 
+             alt="Premium mechanical gaming keyboard with vibrant RGB backlighting" 
+             onmouseover="update(this)" 
+             onmouseleave="undo()"
+             onfocus="update(this)"
+             onblur="undo()">
+
+        <img class="preview" 
+             src="https://picsum.photos/800/500?random=4" 
+             alt="High-end dual monitor streaming setup with pink ambient lighting" 
+             onmouseover="update(this)" 
+             onmouseleave="undo()"
+             onfocus="update(this)"
+             onblur="undo()">
+
+        <img class="preview" 
+             src="https://picsum.photos/800/500?random=5" 
+             alt="Retro arcade game machine cabinet with glowing joystick buttons" 
+             onmouseover="update(this)" 
+             onmouseleave="undo()"
+             onfocus="update(this)"
+             onblur="undo()">
+
+        <img class="preview" 
+             src="https://picsum.photos/800/500?random=6" 
+             alt="Ergonomic racing style gaming chair in front of clean desk" 
+             onmouseover="update(this)" 
+             onmouseleave="undo()"
+             onfocus="update(this)"
+             onblur="undo()">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
